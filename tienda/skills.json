@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 33,
+ "total": 37,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -333,6 +333,48 @@
     "datos"
    ],
    "paquete": "Paquete 6",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-tres-puertas",
+   "resumen": "Verificación en tres puertas: línea base, intervención y diferencia; lo especulativo se descarta.",
+   "nichos": [
+    "seguridad",
+    "ventas",
+    "agentes"
+   ],
+   "paquete": "Paquete 7",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-metodologia-inyectada",
+   "resumen": "Modelo general vuelto especialista cargando la metodología del dominio por tarea, firmada y versionada.",
+   "nichos": [
+    "agentes",
+    "educación"
+   ],
+   "paquete": "Paquete 7",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-corredor-gobernado",
+   "resumen": "Ejecución masiva con gobierno: ritmo, disyuntor, presupuesto duro y alcance cercado.",
+   "nichos": [
+    "operaciones",
+    "seguridad"
+   ],
+   "paquete": "Paquete 7",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-triaje-senal",
+   "resumen": "Ciclo de vida de hallazgos con inventario de cobertura e informe con evidencia y remedio.",
+   "nichos": [
+    "seguridad",
+    "ventas",
+    "operaciones"
+   ],
+   "paquete": "Paquete 7",
    "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
   }
  ]
