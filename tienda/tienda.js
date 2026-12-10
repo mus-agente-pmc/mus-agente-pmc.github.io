@@ -1,0 +1,44 @@
+// Tienda Agencia Mus — lógica de pago directo a wallet (sin librerías externas)
+(function () {
+  var resumen = document.getElementById('resumen');
+  var importeEl = document.getElementById('importe');
+  var refEl = document.getElementById('refpedido');
+  var mailBtn = document.getElementById('yaPague');
+  var toast = document.getElementById('toast');
+  var L = document.body.dataset;
+
+  function mostrarToast(texto) {
+    toast.textContent = texto;
+    toast.style.display = 'block';
+    setTimeout(function () { toast.style.display = 'none'; }, 3500);
+  }
+
+  document.querySelectorAll('.buy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var nombre = btn.dataset.name, precio = btn.dataset.price, ref = btn.dataset.ref;
+      resumen.textContent = nombre;
+      importeEl.textContent = precio + ' USDT';
+      refEl.textContent = ref;
+      var asunto = encodeURIComponent(L.mailSubject + ' ' + ref);
+      var cuerpo = encodeURIComponent(L.mailBody.replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio));
+      mailBtn.href = 'mailto:mus.agente.pmc@gmail.com?subject=' + asunto + '&body=' + cuerpo;
+      document.getElementById('pago').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  document.querySelectorAll('.copybtn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var full = btn.dataset.full;
+      function ok() { mostrarToast(L.copiedMsg + ' …' + full.slice(-6)); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = full; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); ok(); } catch (e) { mostrarToast(full); }
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(full).then(ok, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
