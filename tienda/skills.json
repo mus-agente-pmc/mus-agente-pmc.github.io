@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 29,
+ "total": 33,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -292,6 +292,47 @@
     "operaciones"
    ],
    "paquete": "Paquete 5",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-equipo-por-tarea",
+   "resumen": "El equipo se arma según el tipo de tarea: tabla tarea→roles, coordinador siempre, máximo ocho.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Paquete 6",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-coordinador",
+   "resumen": "Coordinador anti-deriva: cada entrega se compara contra el objetivo; nadie se va por las ramas.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Paquete 6",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-memoria-equipo",
+   "resumen": "Memoria compartida con ámbitos: buscar patrones antes, guardar lo aprendido después.",
+   "nichos": [
+    "agentes",
+    "educación",
+    "operaciones"
+   ],
+   "paquete": "Paquete 6",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-enjambre-cuando",
+   "resumen": "Enjambre solo con paralelismo explícito; un agente solo para lo demás, contando el coste de coordinar.",
+   "nichos": [
+    "agentes",
+    "datos"
+   ],
+   "paquete": "Paquete 6",
    "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
   }
  ]
