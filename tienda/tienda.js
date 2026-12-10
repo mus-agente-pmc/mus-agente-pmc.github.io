@@ -29,6 +29,11 @@
       if (tgBtn && L.tgBody) {
         var tgTxt = L.tgBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
         tgBtn.href = 'https://t.me/PMCShopCuba?text=' + encodeURIComponent(tgTxt);
+      var waBtn = document.getElementById('waAviso');
+      if (waBtn && L.waBody) {
+        var waTxt = L.waBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
+        waBtn.href = 'https://wa.me/5355495059?text=' + encodeURIComponent(waTxt);
+      }
       }
       document.getElementById('pago').scrollIntoView({ behavior: 'smooth' });
     });
