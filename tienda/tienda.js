@@ -20,7 +20,8 @@
       importeEl.textContent = precio + ' USDT';
       refEl.textContent = ref;
       var asunto = encodeURIComponent(L.mailSubject + ' ' + ref);
-      var cuerpo = encodeURIComponent(L.mailBody.replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio));
+      var cuerpoTxt = L.mailBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
+      var cuerpo = encodeURIComponent(cuerpoTxt);
       mailBtn.href = 'mailto:mus.agente.pmc@gmail.com?subject=' + asunto + '&body=' + cuerpo;
       document.getElementById('pago').scrollIntoView({ behavior: 'smooth' });
     });
