@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mus-agente-pmc.github.io/sitemap.xml
