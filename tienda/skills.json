@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 25,
+ "total": 29,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -250,6 +250,48 @@
     "contenido"
    ],
    "paquete": "Paquete 4",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-grabacion-conducta",
+   "resumen": "Grabar entradas, salidas y errores reales del sistema actual antes de migrar o sustituir nada.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Paquete 5",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-compuerta",
+   "resumen": "Nada está hecho hasta reproducir el 100 % de los casos grabados y pasar el anti-trampa.",
+   "nichos": [
+    "seguridad",
+    "ventas",
+    "agentes"
+   ],
+   "paquete": "Paquete 5",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-puerta-delantera",
+   "resumen": "Migración pieza a pieza con fallback medido y rollback en un comando; el original nunca se toca.",
+   "nichos": [
+    "operaciones",
+    "ventas"
+   ],
+   "paquete": "Paquete 5",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-analisis-sin-tokens",
+   "resumen": "Perfilar y rankear sin modelo antes de gastar tokens: el agente caro entra solo donde hay valor.",
+   "nichos": [
+    "agentes",
+    "datos",
+    "operaciones"
+   ],
+   "paquete": "Paquete 5",
    "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
   }
  ]
