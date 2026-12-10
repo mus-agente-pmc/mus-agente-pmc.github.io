@@ -25,6 +25,11 @@
       var cuerpoTxt = L.mailBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
       var cuerpo = encodeURIComponent(cuerpoTxt);
       mailBtn.href = 'mailto:mus.agente.pmc@gmail.com?subject=' + asunto + '&body=' + cuerpo;
+      var tgBtn = document.getElementById('tgAviso');
+      if (tgBtn && L.tgBody) {
+        var tgTxt = L.tgBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
+        tgBtn.href = 'https://t.me/PMCShopCuba?text=' + encodeURIComponent(tgTxt);
+      }
       document.getElementById('pago').scrollIntoView({ behavior: 'smooth' });
     });
   });
