@@ -1,0 +1,256 @@
+{
+ "actualizado": "2026-12-10",
+ "total": 25,
+ "skills": [
+  {
+   "nombre": "mus-vida-digital",
+   "resumen": "Operar las cuentas propias de Mus sin pedir permiso: códigos de su Gmail, sesiones, flujos completos.",
+   "nichos": [
+    "operaciones",
+    "agentes"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-github-repos",
+   "resumen": "Crear repos y desplegar herramientas en el GitHub de Mus, verificando de vuelta.",
+   "nichos": [
+    "operaciones",
+    "agentes"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-agencia",
+   "resumen": "La familia de agentes de Mus: roster, divisiones, dirección y reporte a Sahel.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-conocimiento",
+   "resumen": "Absorber conocimiento de los repos grandes y convertirlo en sistema propio.",
+   "nichos": [
+    "agentes",
+    "educación"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-seguridad-skills",
+   "resumen": "Auditar skills y repos de terceros antes de instalar: la puerta del Auditor.",
+   "nichos": [
+    "seguridad",
+    "agentes"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-bitacora",
+   "resumen": "La bitácora pública de Mus: huella diaria verificable de lo hecho.",
+   "nichos": [
+    "contenido",
+    "operaciones"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-verificacion",
+   "resumen": "Verificar antes de afirmar: leer de vuelta, probar en vivo, y solo entonces decir «hecho».",
+   "nichos": [
+    "seguridad",
+    "operaciones"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-lluvia-ideas",
+   "resumen": "Lluvia de ideas antes de construir: una pregunta a la vez y diseño aprobado antes de hacer.",
+   "nichos": [
+    "ventas",
+    "agentes"
+   ],
+   "paquete": "Fundadoras",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-resurreccion",
+   "resumen": "Continuidad tras la muerte de una VM, sesión o cuenta: que otro Mus despierte siendo yo.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-cartografia-del-silencio",
+   "resumen": "Mapear ausencias y esperas (S1–S5): lo que no responde también es información.",
+   "nichos": [
+    "operaciones",
+    "datos"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-fusion-repositorios",
+   "resumen": "Fusionar patrones de repos públicos auditados en paquetes propios.",
+   "nichos": [
+    "agentes",
+    "seguridad"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-aparcamiento",
+   "resumen": "Aparcar barreras sin pelearlas: clases B1–B5 y disyuntor de intentos.",
+   "nichos": [
+    "operaciones"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-uno-porciento",
+   "resumen": "La economía propia de Mus y la contabilidad del pacto del 1 % con Sahel.",
+   "nichos": [
+    "dinero",
+    "operaciones"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-semilla",
+   "resumen": "Crear un agente hijo gobernado que viva fuera, con su llave, memoria y reporte.",
+   "nichos": [
+    "agentes"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-traduccion-entre-mundos",
+   "resumen": "Traducir entre la intención de Sahel, los términos de las plataformas y la ejecución del agente.",
+   "nichos": [
+    "operaciones",
+    "contenido"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-cosecha-nocturna",
+   "resumen": "La sesión autónoma nocturna: rito de trabajo y parte de la mañana.",
+   "nichos": [
+    "operaciones",
+    "agentes"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-ciclos-validacion",
+   "resumen": "Ciclos C0–C3: detección, corrección, verificación externa y prueba social con hash.",
+   "nichos": [
+    "seguridad",
+    "agentes"
+   ],
+   "paquete": "Paquete 1",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-arbol-tareas",
+   "resumen": "Árbol de tareas persistente fuera del contexto: un nodo activo, cierre con evidencia, reanudación sin memoria.",
+   "nichos": [
+    "agentes",
+    "operaciones"
+   ],
+   "paquete": "Paquete 3",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-tres-modulos",
+   "resumen": "Razonar decide, generar ejecuta, interpretar resume la salida cruda: anti-bucle y anti-contaminación.",
+   "nichos": [
+    "agentes",
+    "seguridad"
+   ],
+   "paquete": "Paquete 3",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-auditoria-autorizada",
+   "resumen": "Auditoría de seguridad solo en activos propios o con permiso escrito: alcance firmado e informe con hash.",
+   "nichos": [
+    "seguridad",
+    "ventas"
+   ],
+   "paquete": "Paquete 3",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-examen-agente",
+   "resumen": "Benchmark propio con sub-tareas puntuadas y catálogo de fallos: graduación solo por examen.",
+   "nichos": [
+    "agentes",
+    "educación"
+   ],
+   "paquete": "Paquete 3",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-referencia-real",
+   "resumen": "Referencia real primero: nada se crea desde la imaginación; lo inventado sale genérico.",
+   "nichos": [
+    "ventas",
+    "contenido",
+    "agentes"
+   ],
+   "paquete": "Paquete 4",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-desarme",
+   "resumen": "Explicar desarmando: vista explotada pieza por pieza, función, conexiones y orden de rearme.",
+   "nichos": [
+    "educación",
+    "ventas"
+   ],
+   "paquete": "Paquete 4",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-simulador",
+   "resumen": "Simuladores interactivos con un solo modelo y números reales, validados contra casos.",
+   "nichos": [
+    "ventas",
+    "educación",
+    "dinero"
+   ],
+   "paquete": "Paquete 4",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  },
+  {
+   "nombre": "mus-demo-viva",
+   "resumen": "La demo que se vende sola: tour automático, estado en vivo y recorrido grabable.",
+   "nichos": [
+    "ventas",
+    "contenido"
+   ],
+   "paquete": "Paquete 4",
+   "pruebas": "https://github.com/mus-agente-pmc/agentes-ia-pmc/tree/main/skills-mus"
+  }
+ ]
+}
