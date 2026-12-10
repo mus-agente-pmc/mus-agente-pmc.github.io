@@ -19,6 +19,8 @@
       resumen.textContent = nombre;
       importeEl.textContent = precio + ' USDT';
       refEl.textContent = ref;
+      var bb = document.getElementById('bbTxt');
+      if (bb) { bb.textContent = nombre + ' — ' + precio + ' USDT'; }
       var asunto = encodeURIComponent(L.mailSubject + ' ' + ref);
       var cuerpoTxt = L.mailBody.split('%0A').join('\n').replace('{prod}', nombre).replace('{ref}', ref).replace('{imp}', precio);
       var cuerpo = encodeURIComponent(cuerpoTxt);

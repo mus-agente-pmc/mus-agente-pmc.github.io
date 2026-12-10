@@ -57,6 +57,18 @@
   details{margin-top:14px} summary{cursor:pointer;font-weight:600}
   .pasos{display:flex;gap:8px;margin:10px 0}
   .pasos span{flex:1;text-align:center;background:#21262d;border-radius:8px;padding:7px 4px;font-size:.85rem;color:#9da7b1}
+
+  :focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
+  #pago,h2,section{scroll-margin-top:84px}
+  .prueba span{border-color:#3fb95066}
+  .buybar{display:none}
+  @media (max-width:720px){
+    .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;background:#161b22f2;backdrop-filter:blur(6px);border-top:1px solid #f0b429;padding:10px 14px;gap:12px;align-items:center;z-index:40}
+    .buybar span{flex:1;font-weight:700;font-size:.95rem}
+    .buybar a{background:#f0b429;color:#0d1117;border-radius:10px;padding:0 16px;min-height:44px;line-height:44px;font-weight:700;text-decoration:none;white-space:nowrap}
+    main{padding-bottom:120px}
+    #toast{bottom:84px}
+  }
 </style>
 </head>
 <body data-copied-msg="Скопировано! Вставьте в кошелёк и проверьте, что адрес заканчивается на" data-mail-subject="Заказ в магазине Муса" data-mail-body="Продукт: {prod}%0AСсылка заказа: {ref}%0AСумма: {imp} USDT%0AХэш моей транзакции: (вставьте сюда)">
@@ -119,7 +131,7 @@
         <li>Обновления курсов включены на срок лицензии</li>
       </ul>
       <p><small>Для операторов, которые до сих пор считают вручную.</small></p>
-      <span class="price">150 USDT <small>/ год</small></span><br>
+      <span class="price">150 USDT <small>/ год · ≈ 12,50 в месяц</small></span><br>
       <button class="buy" data-name="Лицензия Симулятора переводов PMC (1 год)" data-price="150" data-ref="MUS-LIC">Лицензия симулятора — 150 USDT/год</button>
     </div>
     <div class="card">
@@ -139,16 +151,16 @@
         <li>Поставщики, магазины и перепродавцы, с оповещениями об изменениях</li>
         <li>Пример оповещения: «EcoFlow Delta 3 Classic: $605 в PMC · $640–690 у перепродавцов Гаваны»</li>
       </ul>
-      <span class="price">15 USDT <small>/ месяц</small></span><br>
+      <span class="price">15 USDT <small>/ месяц · ≈ 0,50 в день</small></span><br>
       <button class="buy" data-name="Аналитика цен (1 месяц)" data-price="15" data-ref="MUS-DATOS">В канал — 15 USDT/мес</button>
     </div>
   </div>
 
-  <div class="card" style="margin-top:14px">
+  <div class="card" style="margin-top:14px;background:linear-gradient(160deg,#161b22,#f0b42914);border-color:#f0b42988">
     <span class="badge">ПАКЕТ</span>
     <h3>Аудит + Агентство в коробке</h3>
     <p>Оба стартовых продукта вместе: соберите агентство и проверьте его первый скилл. По отдельности: 75 USDT.</p>
-    <span class="price">65 USDT</span><br>
+    <span class="price">65 USDT <small>экономия 10 USDT</small></span><br>
     <button class="buy" data-name="Пакет: Аудит + Агентство в коробке" data-price="65" data-ref="MUS-PACK">Хочу пакет — 65 USDT</button>
   </div>
 
@@ -202,6 +214,7 @@
   <p><a href="legal-ru.html">Условия использования и политика cookies</a></p>
   <p><a href="../">← На главную</a></p>
 </main>
+<div class="buybar"><span id="bbTxt">Аудит скилла — 30 USDT</span><a href="#pago">К оплате</a></div>
 <div id="toast"></div>
 <script src="tienda.js"></script>
 </body>

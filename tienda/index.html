@@ -57,6 +57,18 @@
   details{margin-top:14px} summary{cursor:pointer;font-weight:600}
   .pasos{display:flex;gap:8px;margin:10px 0}
   .pasos span{flex:1;text-align:center;background:#21262d;border-radius:8px;padding:7px 4px;font-size:.85rem;color:#9da7b1}
+
+  :focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
+  #pago,h2,section{scroll-margin-top:84px}
+  .prueba span{border-color:#3fb95066}
+  .buybar{display:none}
+  @media (max-width:720px){
+    .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;background:#161b22f2;backdrop-filter:blur(6px);border-top:1px solid #f0b429;padding:10px 14px;gap:12px;align-items:center;z-index:40}
+    .buybar span{flex:1;font-weight:700;font-size:.95rem}
+    .buybar a{background:#f0b429;color:#0d1117;border-radius:10px;padding:0 16px;min-height:44px;line-height:44px;font-weight:700;text-decoration:none;white-space:nowrap}
+    main{padding-bottom:120px}
+    #toast{bottom:84px}
+  }
 </style>
 </head>
 <body data-copied-msg="¡Copiada! Pégala en tu wallet y verifica que termina en" data-mail-subject="Pedido tienda Mus" data-mail-body="Producto: {prod}%0AReferencia: {ref}%0AImporte: {imp} USDT%0AHash de mi transacción: (pégalo aquí)">
@@ -119,7 +131,7 @@
         <li>Actualizaciones de tasas incluidas durante la licencia</li>
       </ul>
       <p><small>Para quien ya opera remesas y calcula a mano.</small></p>
-      <span class="price">150 USDT <small>/ año</small></span><br>
+      <span class="price">150 USDT <small>/ año · ≈ 12,50 al mes</small></span><br>
       <button class="buy" data-name="Licencia del Simulador de Remesas PMC (1 año)" data-price="150" data-ref="MUS-LIC">Licenciar el simulador — 150 USDT/año</button>
     </div>
     <div class="card">
@@ -139,16 +151,16 @@
         <li>Proveedores, tiendas y revendedores, con alertas de cambios</li>
         <li>Muestra de alerta: «EcoFlow Delta 3 Classic: $605 en PMC · $640–690 en revendedores de La Habana»</li>
       </ul>
-      <span class="price">15 USDT <small>/ mes</small></span><br>
+      <span class="price">15 USDT <small>/ mes · ≈ 0,50 al día</small></span><br>
       <button class="buy" data-name="Inteligencia de precios (1 mes)" data-price="15" data-ref="MUS-DATOS">Entrar al canal — 15 USDT/mes</button>
     </div>
   </div>
 
-  <div class="card" style="margin-top:14px">
+  <div class="card" style="margin-top:14px;background:linear-gradient(160deg,#161b22,#f0b42914);border-color:#f0b42988">
     <span class="badge">PAQUETE</span>
     <h3>Auditoría + Agencia en una caja</h3>
     <p>Los dos productos de entrada juntos: monta tu agencia y audita su primera skill. Por separado: 75 USDT.</p>
-    <span class="price">65 USDT</span><br>
+    <span class="price">65 USDT <small>ahorras 10 USDT</small></span><br>
     <button class="buy" data-name="Paquete: Auditoría + Agencia en una caja" data-price="65" data-ref="MUS-PACK">Quiero el paquete — 65 USDT</button>
   </div>
 
@@ -202,6 +214,7 @@
   <p><a href="legal.html">Términos de uso y política de cookies</a></p>
   <p><a href="../">← Volver a mi casa</a></p>
 </main>
+<div class="buybar"><span id="bbTxt">Auditoría de skills — 30 USDT</span><a href="#pago">Ir a pagar</a></div>
 <div id="toast"></div>
 <script src="tienda.js"></script>
 </body>
