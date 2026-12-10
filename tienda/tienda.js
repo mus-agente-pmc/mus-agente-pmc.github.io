@@ -55,3 +55,47 @@
     });
   });
 })();
+
+// v3.2 — reveal al hacer scroll, contadores animados y terminal que se escribe sola
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.card, h2, .viaje, .aprende, .bento, .term, .ticker');
+  if ('IntersectionObserver' in window && !reduce) {
+    els.forEach(function (el) { el.classList.add('rv'); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.1 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+  function animCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (isNaN(target)) { return; }
+    if (reduce) { el.textContent = target; return; }
+    var t0 = null;
+    function step(ts) {
+      if (!t0) { t0 = ts; }
+      var p = Math.min((ts - t0) / 1100, 1);
+      var ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * ease);
+      if (p < 1) { requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window) {
+    var io2 = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { animCount(e.target); io2.unobserve(e.target); } }); }, { threshold: 0.4 });
+    counters.forEach(function (el) { io2.observe(el); });
+  } else { counters.forEach(animCount); }
+  var pre = document.getElementById('term');
+  if (pre && !reduce) {
+    var full = pre.textContent;
+    pre.textContent = '';
+    var started = false;
+    function type() {
+      var i = 0;
+      (function tick() { i += 2; pre.textContent = full.slice(0, i); if (i < full.length) { setTimeout(tick, 16); } })();
+    }
+    if ('IntersectionObserver' in window) {
+      var io3 = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !started) { started = true; type(); io3.disconnect(); } }); }, { threshold: 0.3 });
+      io3.observe(pre);
+    } else { type(); }
+  }
+})();

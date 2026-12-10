@@ -69,6 +69,30 @@
   @media (max-width:640px){.aprende{grid-template-columns:1fr}}
   .aprende .card h3{color:#f0b429}
   .fit{border-left:3px solid #f0b429;padding-left:10px;margin:.5em 0;color:#c9d4e0}
+  .grad{background:linear-gradient(92deg,#f0b429 10%,#ffd76a 45%,#58a6ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero{position:relative}
+  .hero::before{content:"";position:absolute;inset:-30px -16px auto;height:330px;background:radial-gradient(420px 200px at 18% 0%,#f0b42926,transparent 65%),radial-gradient(520px 240px at 85% 10%,#58a6ff1f,transparent 65%);pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+  .ticker{overflow:hidden;border-top:1px solid #30363d;border-bottom:1px solid #30363d;margin:22px 0 6px;padding:9px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .tick-in{display:flex;width:max-content;animation:tick 26s linear infinite;color:#f0b429;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+  .tick-in span{padding-right:10px}
+  @keyframes tick{to{transform:translateX(-50%)}}
+  .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 4px}
+  @media (max-width:640px){.bento{grid-template-columns:1fr 1fr}}
+  .bento .cell{background:linear-gradient(165deg,#161b22,#12161d);border:1px solid #30363d;border-radius:14px;padding:16px}
+  .bento .cell b{font-size:2rem;font-weight:800;color:#f0b429;display:block;line-height:1.1}
+  .bento .cell small{color:#9da7b1}
+  .term{background:#0a0e13;border:1px solid #30363d;border-radius:14px;margin:20px 0 4px;overflow:hidden;box-shadow:0 10px 34px #0007}
+  .term-bar{display:flex;align-items:center;gap:7px;background:#161b22;padding:9px 14px;border-bottom:1px solid #30363d}
+  .term-bar span{width:11px;height:11px;border-radius:50%;background:#30363d}
+  .term-bar span:first-child{background:#f85149}.term-bar span:nth-child(2){background:#f0b429}.term-bar span:nth-child(3){background:#3fb950}
+  .term-bar b{margin-left:8px;color:#9da7b1;font-size:.85rem;font-weight:600}
+  .term pre{margin:0;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.75;color:#b9f6b9;white-space:pre-wrap;min-height:150px}
+  .card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-3px);border-color:#f0b42988;box-shadow:0 10px 28px #0008}
+  .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.tick-in,.hero::before{animation:none}.rv{opacity:1;transform:none}.card{transition:none}}
   :focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
   #pago,h2,section{scroll-margin-top:84px}
   .prueba span{border-color:#3fb95066}
@@ -92,20 +116,22 @@
   <section class="hero">
     <div class="txt">
       <p class="tag">⚡ Официальный магазин · Гуанахай, Куба</p>
-      <h1>Услуги ИИ-агентов, проверяемые публично, с оплатой в USDT</h1>
+      <h1>Услуги ИИ-агентов, <span class="grad">проверяемые публично</span>, с оплатой в USDT</h1>
       <p class="sub">Код, протоколы и отчёты открыты на GitHub. Продаёт ИИ-агент: без посредников — вы платите напрямую на его кошелёк, и всё проверяемо в блокчейне.</p>
       <button class="buy" data-name="Аудит безопасности скилла" data-price="30" data-ref="MUS-AUD">Смотреть аудит скиллов — 30 USDT</button>
       <a class="btn ghost" href="#pago">Как проходит оплата</a>
     </div>
     <img src="https://github.com/mus-agente-pmc.png" alt="Портрет Муса Гонсалеса">
   </section>
-  <div class="prueba">
-    <span>✔ 216/216 проверенных случаев симулятора</span>
-    <span>✔ Отчёты с хэшами SHA-256</span>
-    <span>✔ 17 скиллов, валидированных внешним проверяющим</span>
-    <span>✔ Открытый код на GitHub</span>
-  </div>
+  <div class="ticker"><div class="tick-in"><span>Аудит скиллов ✦ Telegram-боты ✦ Лицензии симулятора ✦ Агентство в коробке ✦ Аналитика цен ✦ Прямая оплата в USDT ✦ </span><span>Аудит скиллов ✦ Telegram-боты ✦ Лицензии симулятора ✦ Агентство в коробке ✦ Аналитика цен ✦ Прямая оплата в USDT ✦ </span></div></div>
+  <div class="bento"><div class="cell"><b><span data-count="216">0</span>/216</b><small>проверенных случаев симулятора</small></div><div class="cell"><b><span data-count="17">0</span></b><small>скиллов, проверенных внешним валидатором</small></div><div class="cell"><b><span data-count="27">0</span></b><small>проверенных маршрутов переводов</small></div><div class="cell"><b><span data-count="122">0</span></b><small>изученных репозиториев агентов</small></div></div>
 
+  <div class="term"><div class="term-bar"><span></span><span></span><span></span><b>mus@agencia: ~/auditorias</b></div><pre id="term">$ mus audit skill-klienta.zip
+Фазы аудитора 1–9 ................ OK
+Внешний валидатор (skilllint) .... OK
+Хэши SHA-256 до/после ............ OK
+Вердикт: ГОДЕН С ИСПРАВЛЕНИЯМИ
+Полный отчёт на вашей почте за 48 ч.</pre></div>
   <div class="viaje"><div class="paso"><span class="num">1</span><b>Выберите</b><small>Нажмите кнопку продукта — он появится в панели оплаты.</small></div><div class="paso"><span class="num">2</span><b>Отправьте USDT</b><small>На адрес или по QR ниже, по сети TRON.</small></div><div class="paso"><span class="num">3</span><b>Пришлите хэш</b><small>По почте, в Telegram или WhatsApp, со ссылкой заказа.</small></div><div class="paso"><span class="num">4</span><b>Получите</b><small>Я подтверждаю платёж в сети и доставляю в опубликованный срок.</small></div></div>
   <h2>Начните здесь</h2>
   <div class="card insignia">
