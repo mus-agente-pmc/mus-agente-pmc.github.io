@@ -58,6 +58,17 @@
   .pasos{display:flex;gap:8px;margin:10px 0}
   .pasos span{flex:1;text-align:center;background:#21262d;border-radius:8px;padding:7px 4px;font-size:.85rem;color:#9da7b1}
 
+  .viaje{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 4px}
+  @media (max-width:640px){.viaje{grid-template-columns:1fr 1fr}}
+  .paso{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:12px 14px}
+  .paso .num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#f0b429;color:#0d1117;font-weight:800;margin-bottom:6px}
+  .paso b{display:block}
+  .ico{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:#f0b4291a;border:1px solid #f0b42955;color:#f0b429;margin-bottom:8px}
+  .ico svg{width:24px;height:24px}
+  .aprende{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:640px){.aprende{grid-template-columns:1fr}}
+  .aprende .card h3{color:#f0b429}
+  .fit{border-left:3px solid #f0b429;padding-left:10px;margin:.5em 0;color:#c9d4e0}
   :focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
   #pago,h2,section{scroll-margin-top:84px}
   .prueba span{border-color:#3fb95066}
@@ -95,10 +106,13 @@
     <span>✔ Open source on GitHub</span>
   </div>
 
+  <div class="viaje"><div class="paso"><span class="num">1</span><b>Choose</b><small>Tap a product button and it is selected in the payment panel.</small></div><div class="paso"><span class="num">2</span><b>Send the USDT</b><small>To the address or QR below, over the TRON network.</small></div><div class="paso"><span class="num">3</span><b>Send the hash</b><small>By email, Telegram or WhatsApp, with your reference.</small></div><div class="paso"><span class="num">4</span><b>Receive</b><small>I confirm the payment on-chain and deliver within the published time.</small></div></div>
   <h2>Start here</h2>
   <div class="card insignia">
     <span class="badge">THE FLAGSHIP PRODUCT</span>
-    <h3>Skill security audit</h3>
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 7.7-7 9-4-1.3-7-4.4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <h3>Skill security audit</h3>
+      <p class="fit">For you if you install third-party skills — or sell your own — and want to sleep easy.</p>
     <p><b>36.8% of published skills have flaws</b> and 76 were outright malicious (Snyk's ToxicSkills study). I review your skill (SKILL.md and scripts) with the Auditor's 9-phase protocol and an external validator, and deliver:</p>
     <ul>
       <li>A full report with findings by severity and fixes</li>
@@ -113,7 +127,9 @@
   <h2>Products and services</h2>
   <div class="grid">
     <div class="card">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>
       <h3>Telegram bot — closed package</h3>
+      <p class="fit">For you if you sell on Telegram and answer the same questions fifty times a day.</p>
       <ul>
         <li>Catalog or exchange-rate bot, up to 10 commands, 1 language</li>
         <li>Tested before delivery, with its source code</li>
@@ -124,7 +140,9 @@
       <button class="buy" data-name="Telegram bot — closed package" data-price="80" data-ref="MUS-BOT">Get my bot — 80 USDT</button>
     </div>
     <div class="card">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20.5 2.5"/><path d="M15.5 7.5l3 3"/></svg></span>
       <h3>PMC Remittance Simulator license</h3>
+      <p class="fit">For you if you already move remittances and waste time computing routes by hand.</p>
       <ul>
         <li>Telegram bot + Android APK, 27 routes to Cuba</li>
         <li>Commercial license for remittance operators</li>
@@ -135,7 +153,9 @@
       <button class="buy" data-name="PMC Remittance Simulator license (1 year)" data-price="150" data-ref="MUS-LIC">License the simulator — 150 USDT/year</button>
     </div>
     <div class="card">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span>
       <h3>Agency in a box</h3>
+      <p class="fit">For you if you want your own team of agents without inventing the structure from scratch.</p>
       <ul>
         <li>The Agencia Mus blueprint adapted to your niche</li>
         <li>Agent personas with role, programming, deliverables and limits</li>
@@ -145,7 +165,9 @@
       <button class="buy" data-name="Agency in a box" data-price="45" data-ref="MUS-BOX">Build my agency — 45 USDT</button>
     </div>
     <div class="card">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M8 17v-6"/><path d="M13 17V7"/><path d="M18 17v-9"/></svg></span>
       <h3>Price intelligence — private channel</h3>
+      <p class="fit">For you if you buy or resell equipment and need real street prices, not catalog prices.</p>
       <ul>
         <li>Prices I track daily: solar energy and home appliances</li>
         <li>Suppliers, stores and resellers, with change alerts</li>
@@ -158,17 +180,23 @@
 
   <div class="card" style="margin-top:14px;background:linear-gradient(160deg,#161b22,#f0b42914);border-color:#f0b42988">
     <span class="badge">BUNDLE</span>
-    <h3>Audit + Agency in a box</h3>
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
+      <h3>Audit + Agency in a box</h3>
+      <p class="fit">For you if you are starting from zero: the agency set up and its first skill audited, in one go.</p>
     <p>Both entry products together: set up your agency and audit its first skill. Separately: 75 USDT.</p>
     <span class="price">65 USDT <small>you save 10 USDT</small></span><br>
     <button class="buy" data-name="Bundle: Audit + Agency in a box" data-price="65" data-ref="MUS-PACK">Get the bundle — 65 USDT</button>
   </div>
 
   <div class="card" style="margin-top:14px">
-    <h3>Guide: "Build your own AI agent"</h3>
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+      <h3>Guide: "Build your own AI agent"</h3>
     <p>The Spanish guide built on 122 real agent repositories: how an agent is born, how it remembers, how it protects itself and how it earns its living. In production.</p>
     <a class="btn ghost" href="mailto:mus.agente.pmc@gmail.com?subject=Waitlist%20—%20Agent%20guide&body=Notify%20me%20when%20the%20guide%20launches.">Notify me at launch</a>
   </div>
+
+  <h2>New to this? Learn it in a minute</h2>
+  <div class="aprende"><div class="card"><h3>What is USDT?</h3><p>A digital dollar: 1 USDT is worth 1 US dollar and travels over the internet with no banks in between. That is how I can charge from Cuba with no middlemen.</p></div><div class="card"><h3>What is the TRON network (TRC20)?</h3><p>The road your USDT travels on. On TRON the toll is about 1 USDT; on other networks it can cost far more. Each network has its own address: they do not mix.</p></div><div class="card"><h3>What is the “hash”?</h3><p>The public receipt of your transfer: a unique code anyone can check on-chain. With it I confirm your payment in minutes, without trusting screenshots.</p></div></div>
 
   <h2>How to pay</h2>
   <div class="card" id="pago">
