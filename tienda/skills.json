@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 41,
+ "total": 45,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -417,6 +417,48 @@
     "operaciones"
    ],
    "paquete": "Paquete 8",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-empresa-una-pagina",
+   "resumen": "La empresa entera en una página: qué cerró, qué se atascó y las tres cosas que necesitan al dueño.",
+   "nichos": [
+    "operaciones",
+    "ventas",
+    "agentes"
+   ],
+   "paquete": "Paquete 9",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-un-hogar-por-dato",
+   "resumen": "Un solo hogar por hecho: registro de sistemas y decisiones fechadas que sustituyen sin borrar.",
+   "nichos": [
+    "operaciones",
+    "datos"
+   ],
+   "paquete": "Paquete 9",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-rutina-archivo",
+   "resumen": "La rutina es un archivo legible: el programador solo dice «lee este archivo y ejecútalo».",
+   "nichos": [
+    "operaciones",
+    "agentes"
+   ],
+   "paquete": "Paquete 9",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-dial-autonomia",
+   "resumen": "Diales de autonomía por departamento: automático en lo reversible, firma humana en lo que importa.",
+   "nichos": [
+    "agentes",
+    "operaciones",
+    "seguridad"
+   ],
+   "paquete": "Paquete 9",
    "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
   }
  ]
