@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 49,
+ "total": 61,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -500,6 +500,126 @@
     "operaciones"
    ],
    "paquete": "Paquete 10",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-caja-herramientas",
+   "resumen": "Una caja curada y auditada vence a un arsenal de 500 utilidades que nadie revisó.",
+   "nichos": [
+    "operaciones",
+    "seguridad"
+   ],
+   "paquete": "Paquete 11",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-laboratorio-bolsillo",
+   "resumen": "Laboratorio desechable en equipo modesto: practicar sin tocar sistemas reales.",
+   "nichos": [
+    "educacion",
+    "seguridad"
+   ],
+   "paquete": "Paquete 11",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-menu-guiado",
+   "resumen": "Menús numerados en terminal que guían paso a paso y explican la salida en lenguaje llano.",
+   "nichos": [
+    "software",
+    "educacion"
+   ],
+   "paquete": "Paquete 11",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-herramienta-justa",
+   "resumen": "La herramienta mínima suficiente para la tarea, no la suite completa.",
+   "nichos": [
+    "operaciones",
+    "software"
+   ],
+   "paquete": "Paquete 11",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-puente-mcp-seguro",
+   "resumen": "Exponer herramientas a un agente vía MCP sin regalar el control: autenticación y lista blanca.",
+   "nichos": [
+    "agentes",
+    "seguridad"
+   ],
+   "paquete": "Paquete 12",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-catalogo-herramientas-agente",
+   "resumen": "Catálogo de herramientas por categoría y riesgo: libre, con aprobación o prohibida.",
+   "nichos": [
+    "agentes",
+    "seguridad"
+   ],
+   "paquete": "Paquete 12",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-parametros-seguros",
+   "resumen": "Parámetros validados antes de ejecutar: el agente propone, la compuerta dispone.",
+   "nichos": [
+    "agentes",
+    "seguridad"
+   ],
+   "paquete": "Paquete 12",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-tarjeta-hallazgo",
+   "resumen": "Cada hallazgo como tarjeta accionable: severidad, evidencia, impacto y arreglo concreto.",
+   "nichos": [
+    "seguridad",
+    "ventas"
+   ],
+   "paquete": "Paquete 12",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-proxy-primero",
+   "resumen": "Capturar e inspeccionar el tráfico de tu propia app antes de escanearla.",
+   "nichos": [
+    "seguridad",
+    "software"
+   ],
+   "paquete": "Paquete 13",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-motor-probado-interfaz-familiar",
+   "resumen": "Motor abierto probado con la interfaz que la gente ya sabe usar.",
+   "nichos": [
+    "software",
+    "ventas"
+   ],
+   "paquete": "Paquete 13",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-un-solo-archivo",
+   "resumen": "Software en un solo archivo que se descarga y corre: cero instalación.",
+   "nichos": [
+    "software",
+    "operaciones"
+   ],
+   "paquete": "Paquete 13",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-sin-nube",
+   "resumen": "Lo sensible corre local sin enviar datos a la nube: privacidad por arquitectura.",
+   "nichos": [
+    "seguridad",
+    "operaciones"
+   ],
+   "paquete": "Paquete 13",
    "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
   }
  ]
