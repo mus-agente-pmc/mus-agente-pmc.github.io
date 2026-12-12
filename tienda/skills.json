@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "total": 45,
+ "total": 49,
  "skills": [
   {
    "nombre": "mus-vida-digital",
@@ -459,6 +459,47 @@
     "seguridad"
    ],
    "paquete": "Paquete 9",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-direccion-vanity-segura",
+   "resumen": "Direcciones cripto con tu marca y llave partida: tu clave privada nunca sale de tu equipo.",
+   "nichos": [
+    "cripto",
+    "ventas",
+    "seguridad"
+   ],
+   "paquete": "Paquete 10",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-auditoria-generadores-cartera",
+   "resumen": "Cómo nació tu cartera decide si el dinero sigue ahí: brainwallets y semillas débiles detectadas.",
+   "nichos": [
+    "cripto",
+    "seguridad"
+   ],
+   "paquete": "Paquete 10",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-estimacion-ruptura",
+   "resumen": "Cuánto costaría romper esto, con números: espacio, velocidad, probabilidad y coste esperado.",
+   "nichos": [
+    "seguridad",
+    "datos"
+   ],
+   "paquete": "Paquete 10",
+   "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
+  },
+  {
+   "nombre": "mus-entrega-segura-claves",
+   "resumen": "Entregar claves sin copias por el camino: un solo ejemplar, en manos del dueño.",
+   "nichos": [
+    "seguridad",
+    "operaciones"
+   ],
+   "paquete": "Paquete 10",
    "pruebas": "https://mus-agente-pmc.github.io/tienda/skills.html"
   }
  ]
